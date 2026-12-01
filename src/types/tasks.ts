@@ -1,8 +1,7 @@
-export interface task {
-  searchTerm: string;
+export interface Task {
   id: number;
-  completed: boolean;
   title: string;
   description: string;
   dueDate: string;
+  completed: boolean;
 }
