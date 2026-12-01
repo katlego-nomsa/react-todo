@@ -1,0 +1,174 @@
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 24px 32px;
+}
+
+.btn-add {
+  align-self: flex-end;
+  width: 48px;
+  height: 48px;
+  margin-top: 500px;
+  border: none;
+  border-radius: 8px;
+  background-color: #8a2be2;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+.hero-container .notes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(100%, 720px);
+  margin: 0 auto;
+}
+
+.bulk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  width: min(100%, 720px);
+  margin: 24px auto 12px;
+}
+
+.bulk-action {
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid #8a2be2;
+  border-radius: 6px;
+  background: white;
+  color: #8a2be2;
+  cursor: pointer;
+}
+
+.bulk-action.bulk-delete {
+  background: #8a2be2;
+  color: white;
+}
+
+.bulk-action:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.hero-container .note-card {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) minmax(120px, auto) auto;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 72px;
+  padding: 16px;
+  border: 2px solid #8a2be2;
+  border-radius: 8px;
+  margin: 0;
+  background: white;
+  color: black;
+  box-sizing: border-box;
+  text-align: left;
+}
+
+.note-check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.note-check .check {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  accent-color: #8a2be2;
+}
+
+.note-content {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.hero-container .note-content h2,
+.hero-container .note-content p,
+.hero-container .note-due-date p {
+  margin: 0;
+}
+
+.hero-container .note-content h2 {
+  margin-bottom: 4px;
+}
+
+.hero-container .note-content h2.completed {
+  text-decoration: line-through;
+}
+
+.note-due-date {
+  white-space: nowrap;
+}
+
+.note-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.note-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  border: 1px solid #8a2be2;
+  border-radius: 6px;
+  background: white;
+  color: #8a2be2;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.note-action.delete {
+  border: none;
+  background: #8a2be2;
+  color: white;
+}
+
+.no-results {
+  padding: 24px 0;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .hero-container .note-card {
+    grid-template-columns: 24px minmax(0, 1fr) auto;
+    gap: 8px 12px;
+  }
+
+  .note-check {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .note-content {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .note-due-date {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .note-actions {
+    grid-column: 3;
+    grid-row: 1 / span 2;
+  }
+}
