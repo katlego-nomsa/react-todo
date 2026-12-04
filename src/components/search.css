@@ -1,0 +1,66 @@
+.container {
+  width: 100%;
+  max-width: 1126px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  background-color: white;
+  padding: 0 32px;
+}
+
+.container main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.container main > div:first-child {
+  flex: 1;
+}
+.Search {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+.search-input {
+  width: 100%;
+  min-width: 0;
+  height: 36px;
+  box-sizing: border-box;
+  border: 2px solid #8a2be2;
+  border-radius: 6px;
+  padding: 0 10px;
+}
+
+.container-2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.option,
+.btn {
+  height: 36px;
+  border: none;
+  border-radius: 6px;
+  background-color: #8a2be2;
+  color: white;
+  box-sizing: border-box;
+}
+
+.option {
+  width: 120px;
+  padding: 0 10px;
+  outline: none;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  padding: 0;
+  cursor: pointer;
+}
